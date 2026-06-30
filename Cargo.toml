@@ -2,7 +2,12 @@
 name = "mynt"
 version = "0.1.0"
 edition = "2024"
-authors = ["JonahPlusPlus <33059163+JonahPlusPlus@users.noreply.github.com>"]
+authors = ["Jonah Henriksson <me@jonahplusplus.dev>"]
+description = "a refreshing error handling crate for proc macros"
+repository = "https://github.com/JonahPlusPlus/mynt"
+license = "MIT OR Apache-2.0"
+keywords = ["error", "proc-macro", "error-handling"]
+categories = ["development-tools::procedural-macro-helpers"]
 exclude = ["/examples"]
 
 [features]

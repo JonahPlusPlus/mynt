@@ -1,5 +1,8 @@
 # mynt 🍬 - a refreshing error handling crate for proc macros
 
+[![Crates.io Version](https://img.shields.io/crates/v/mynt)](https://crates.io/crates/mynt)
+[![docs.rs](https://img.shields.io/docsrs/mynt)](https://docs.rs/mynt)
+
 mynt provides a straightforward way to handle errors
 based on the nightly diagnostic interface.
 It takes a different approach compared to [`manyhow`](https://crates.io/crates/manyhow).
