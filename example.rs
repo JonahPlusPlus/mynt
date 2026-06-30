@@ -1,0 +1,1 @@
+./examples/attribute/src/lib.rs

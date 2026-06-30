@@ -72,7 +72,7 @@
 //! even if other inner macros run into errors.
 //!
 //! ```
-#![doc = include_str!("../examples/attribute/src/lib.rs")]
+#![doc = include_str!("../example.rs")]
 //! ```
 //!
 //! Check out `/examples` on the repository to see how this macro is used and other examples.
