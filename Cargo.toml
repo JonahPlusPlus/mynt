@@ -1,0 +1,25 @@
+[package]
+name = "mynt"
+version = "0.1.0"
+edition = "2024"
+authors = ["JonahPlusPlus <33059163+JonahPlusPlus@users.noreply.github.com>"]
+exclude = ["/examples"]
+
+[features]
+default = ["proc-macro2", "syn"]
+darling = ["dep:darling_core"]
+nightly = []
+proc-macro2 = ["dep:proc-macro2"]
+syn = ["dep:syn"]
+venial = ["dep:venial"]
+yansi = ["dep:yansi"]
+
+[dependencies]
+darling_core = { version = "0.23.0", optional = true }
+proc-macro2 = { version = "1.0.106", optional = true }
+syn = { version = "2.0.118", optional = true, default-features = false }
+venial = { version = "0.6.1", optional = true }
+yansi = { version = "1.0.1", optional = true }
+
+[workspace]
+members = ["examples/*"]

@@ -1,0 +1,11 @@
+[package]
+name = "derive_example"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bytes = "1.12.0"
+derive_example_macros = { version = "0.1.0", path = "macros" }
+
+[dev-dependencies]
+hexify = "0.0.3"

@@ -1,0 +1,15 @@
+[package]
+name = "attribute_example"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+deluxe = "0.5.0"
+mynt = { version = "0.1.0", path = "../.." }
+ordered-multimap = "0.7.3"
+proc-macro2 = "1.0.106"
+quote = "1.0.45"
+syn = { version = "2.0.118", features = ["full"] }
