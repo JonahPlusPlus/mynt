@@ -226,7 +226,7 @@ macro_rules! error {
 macro_rules! bail {
     ($item:expr) => {{
         $crate::Emittable::emit($crate::Level::Error, $item);
-        return ::proc_macro::TokenStream::new().into();
+        return ::core::default::Default::default();
     }};
     ($spans:expr => $message:expr) => {{
         $crate::Diagnostic::spanned(
